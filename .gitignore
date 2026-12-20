@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+.DS_Store
+*.uf2
+*.elf
+__pycache__/
